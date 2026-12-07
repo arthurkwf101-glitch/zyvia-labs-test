@@ -40,9 +40,11 @@ zyvia-labs-test/
 └── .nojekyll    # desativa o Jekyll no GitHub Pages
 ```
 
-O `index.html` é um arquivo único (~5,9 MB). As fotos e o vídeo do hero
+O `index.html` é um arquivo único (~2,3 MB). As fotos e o vídeo do hero
 estão embutidos em base64 dentro dele, para a página funcionar sozinha,
-sem depender de arquivos externos — por isso o arquivo é grande. As únicas
+sem depender de arquivos externos — por isso o arquivo é grande. O vídeo
+do hero foi comprimido para web (720p, ~640 kbps) para a página carregar
+mais rápido; as fotos foram mantidas nas resoluções originais. As únicas
 fontes externas são as fontes do Google Fonts (Cormorant Garamond e Jost).
 
 ## Como ver ao vivo
